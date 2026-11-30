@@ -1,0 +1,325 @@
+{
+  "seed": 42,
+  "gates": {
+    "AND": {
+      "lr": 0.1,
+      "targets": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "predictions": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "epochs_to_converge": 4,
+      "errors_per_epoch": [
+        2,
+        3,
+        3,
+        0
+      ],
+      "weights": [
+        0.2,
+        0.1
+      ],
+      "bias": -0.20000000000000004
+    },
+    "OR": {
+      "lr": 0.1,
+      "targets": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "predictions": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "epochs_to_converge": 4,
+      "errors_per_epoch": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "weights": [
+        0.1,
+        0.1
+      ],
+      "bias": -0.1
+    }
+  },
+  "xor": {
+    "lr": 0.1,
+    "epochs_run": 100,
+    "converged_epoch": null,
+    "max_errors_per_epoch": 4,
+    "min_errors_per_epoch": 3,
+    "errors_per_epoch": [
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "predictions": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "final_error_rate": 0.5
+  },
+  "lr_sweep": {
+    "real_data": "PCA-2 of scaled training split",
+    "max_epochs": 100,
+    "AND": [
+      {
+        "init": "zeros",
+        "lr": 0.01,
+        "epochs_to_converge": 6,
+        "epochs_run": 6,
+        "final_training_error": 0.0
+      },
+      {
+        "init": "zeros",
+        "lr": 0.1,
+        "epochs_to_converge": 4,
+        "epochs_run": 4,
+        "final_training_error": 0.0
+      },
+      {
+        "init": "zeros",
+        "lr": 0.5,
+        "epochs_to_converge": 6,
+        "epochs_run": 6,
+        "final_training_error": 0.0
+      },
+      {
+        "init": "zeros",
+        "lr": 1.0,
+        "epochs_to_converge": 6,
+        "epochs_run": 6,
+        "final_training_error": 0.0
+      },
+      {
+        "init": "random",
+        "lr": 0.01,
+        "epochs_to_converge": 38,
+        "epochs_run": 38,
+        "final_training_error": 0.0
+      },
+      {
+        "init": "random",
+        "lr": 0.1,
+        "epochs_to_converge": 8,
+        "epochs_run": 8,
+        "final_training_error": 0.0
+      },
+      {
+        "init": "random",
+        "lr": 0.5,
+        "epochs_to_converge": 6,
+        "epochs_run": 6,
+        "final_training_error": 0.0
+      },
+      {
+        "init": "random",
+        "lr": 1.0,
+        "epochs_to_converge": 6,
+        "epochs_run": 6,
+        "final_training_error": 0.0
+      }
+    ],
+    "pca2": [
+      {
+        "init": "zeros",
+        "lr": 0.01,
+        "epochs_to_converge": null,
+        "epochs_run": 100,
+        "final_training_error": 0.4406448461162677
+      },
+      {
+        "init": "zeros",
+        "lr": 0.1,
+        "epochs_to_converge": null,
+        "epochs_run": 100,
+        "final_training_error": 0.4406448461162677
+      },
+      {
+        "init": "zeros",
+        "lr": 0.5,
+        "epochs_to_converge": null,
+        "epochs_run": 100,
+        "final_training_error": 0.4406448461162677
+      },
+      {
+        "init": "zeros",
+        "lr": 1.0,
+        "epochs_to_converge": null,
+        "epochs_run": 100,
+        "final_training_error": 0.4406448461162677
+      },
+      {
+        "init": "random",
+        "lr": 0.01,
+        "epochs_to_converge": null,
+        "epochs_run": 100,
+        "final_training_error": 0.43795798729848556
+      },
+      {
+        "init": "random",
+        "lr": 0.1,
+        "epochs_to_converge": null,
+        "epochs_run": 100,
+        "final_training_error": 0.45481191988275527
+      },
+      {
+        "init": "random",
+        "lr": 0.5,
+        "epochs_to_converge": null,
+        "epochs_run": 100,
+        "final_training_error": 0.43453834880312653
+      },
+      {
+        "init": "random",
+        "lr": 1.0,
+        "epochs_to_converge": null,
+        "epochs_run": 100,
+        "final_training_error": 0.45236932095749877
+      }
+    ],
+    "pca2_sigmoid_unit_training_error": 0.449438202247191,
+    "majority_class_training_error": 0.4838788470933073
+  },
+  "all_features": {
+    "lr": 0.1,
+    "epochs_run": 100,
+    "epochs_to_converge": null,
+    "final_training_error": 0.12359550561797752,
+    "validation_accuracy": 0.8563283922462942
+  },
+  "activations": {
+    "dataset": "make_moons(n_samples=200, noise=0.2, random_state=42)",
+    "step": {
+      "training_accuracy": 0.84,
+      "output_min": 0.0,
+      "output_max": 1.0,
+      "outputs_outside_0_1": 0
+    },
+    "sigmoid": {
+      "training_accuracy": 0.845,
+      "output_min": 0.00840616884023489,
+      "output_max": 0.9892910256372414,
+      "outputs_outside_0_1": 0
+    },
+    "linear": {
+      "training_accuracy": 0.845,
+      "output_min": -0.24341118551880614,
+      "output_max": 1.1754100345819145,
+      "outputs_outside_0_1": 40
+    }
+  }
+}
