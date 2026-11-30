@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+# scikit-learn: ONLY data split, scaling, metric cross-checks and demo data (not Stage 2 models)
+scikit-learn
+torch
+ucimlrepo
+jupyter
+nbconvert
+pytest
