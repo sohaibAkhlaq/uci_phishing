@@ -1,0 +1,14 @@
+{
+  "best_epoch": 14,
+  "epochs_run": 24,
+  "train_loss_at_best": 0.08687765896320343,
+  "train_loss_at_last": 0.07036538422107697,
+  "val_loss_at_best": 0.11886207014322281,
+  "val_loss_at_last": 0.12504911422729492,
+  "train_acc_at_best": 0.9648265838623047,
+  "train_acc_at_last": 0.9706888198852539,
+  "val_acc_at_best": 0.946408212184906,
+  "val_acc_at_last": 0.9475484490394592,
+  "loss_gap_at_best": 0.03198441118001938,
+  "loss_gap_at_last": 0.05468373000621796
+}
