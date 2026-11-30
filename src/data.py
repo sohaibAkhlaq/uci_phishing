@@ -13,6 +13,8 @@ from src.utils import DATA_DIR, MODELS_DIR, SEED, write_json
 
 TARGET = "label"
 RAW_TARGET = "Result"
+DATASET_ID = 327
+SPLIT_PERCENT = {"train": 70, "val": 15, "test": 15}
 
 
 def load_raw(cache=True):
@@ -26,7 +28,7 @@ def load_raw(cache=True):
         return pd.read_csv(path)
     from ucimlrepo import fetch_ucirepo
 
-    ds = fetch_ucirepo(id=327)
+    ds = fetch_ucirepo(id=DATASET_ID)
     X, y = ds.data.features, ds.data.targets
     df = X.copy()
     df[RAW_TARGET] = y.iloc[:, 0].to_numpy()
@@ -107,6 +109,10 @@ def prepare(seed=SEED, save=True):
     scaler = fit_scaler(X[splits["train"]], MODELS_DIR / "scaler.joblib" if save else None)
 
     summary.update({
+        "dataset_id": DATASET_ID,
+        "feature_values": [-1, 0, 1],
+        "label_mapping_raw_to_model": {"-1": 1, "1": 0},
+        "split_percent": SPLIT_PERCENT,
         "seed": seed,
         "n_features": len(features),
         "rows_after_dedup": int(len(df)),

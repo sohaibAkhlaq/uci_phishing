@@ -84,6 +84,7 @@ def run_handcheck(tol=1e-8):
 SEEDS = [0, 1, 2, 3, 4]
 LAYERS = [30, 16, 1]
 EPOCHS, BATCH, LR, ADAPTIVE_LR = 100, 64, 0.05, 0.01
+TARGET_LOSS = 0.2
 
 
 def _run_seeds(data, lr, momentum=0.0, optimizer="sgd"):
@@ -104,7 +105,7 @@ def _run_seeds(data, lr, momentum=0.0, optimizer="sgd"):
         summary[f"{key}_std"] = float(values.std(ddof=1))
     # epochs needed for the mean training loss to reach a common target
     mean_train = np.mean([r["train_loss"] for r in runs], axis=0)
-    below = np.flatnonzero(mean_train <= 0.2)
+    below = np.flatnonzero(mean_train <= TARGET_LOSS)
     summary["epochs_to_mean_train_loss_0.2"] = int(below[0]) + 1 if len(below) else None
     return {"lr": lr, "momentum": momentum, "optimizer": optimizer,
             "runs": runs, "summary": summary}
@@ -128,7 +129,8 @@ def _plot_comparison(variants, name):
 
 
 def _config():
-    return {"layers": LAYERS, "seeds": SEEDS, "epochs": EPOCHS, "batch_size": BATCH}
+    return {"layers": LAYERS, "seeds": SEEDS, "epochs": EPOCHS, "batch_size": BATCH,
+            "train_loss_target": TARGET_LOSS}
 
 
 def run_optimisation(data):

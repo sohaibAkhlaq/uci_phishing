@@ -59,7 +59,7 @@ def run_grid(data):
         spread[key] = {"mean": float(values.mean()), "std": float(values.std(ddof=1)),
                        "min": float(values.min()), "max": float(values.max())}
     chosen = {"selection_rule": "lowest validation loss across the grid, seed 42",
-              "n_configs": len(table), "config": config,
+              "n_configs": len(table), "grid": GRID, "config": config,
               "n_parameters": int(table.loc[best, "n_parameters"]),
               "grid_result": rows[best], "seed_runs": runs, "seed_summary": spread}
     write_json(chosen, "best_config.json")

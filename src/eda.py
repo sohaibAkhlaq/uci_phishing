@@ -83,6 +83,7 @@ def run_eda(data):
         "phishing_fraction_after_dedup": summary["phishing_ratio_after_dedup"],
         "features_taking_value_0": int((table["0"] > 0).sum()),
         "top_feature_label_correlations": {k: float(v) for k, v in top_label[:8].items()},
+        "correlation_thresholds_used": [0.05, 0.5],
         "features_with_abs_label_corr_below_0.05": int((label_corr.abs() < 0.05).sum()),
         "top_feature_pairs": [{"a": a, "b": b, "r": float(r)} for (a, b), r in top_pairs.items()],
         "feature_pairs_abs_r_above_0.5": int((upper.abs() > 0.5).sum()),

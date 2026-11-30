@@ -110,7 +110,8 @@ def activation_experiment():
         "sigmoid": DeltaUnit("sigmoid").fit(X, y, lr=1.0, epochs=3000),
         "linear": DeltaUnit("linear").fit(X, y, lr=0.1, epochs=3000),
     }
-    out = {"dataset": "make_moons(n_samples=200, noise=0.2, random_state=42)"}
+    out = {"dataset": "make_moons(n_samples=200, noise=0.2, random_state=42)",
+           "n_samples": len(y), "noise": 0.2}
     fig, axes = plt.subplots(1, 3, figsize=(15, 4))
     for ax, (name, m) in zip(axes, models.items()):
         fn = m.predict if name == "step" else m.output

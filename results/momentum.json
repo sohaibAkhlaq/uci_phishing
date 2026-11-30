@@ -13,7 +13,8 @@
       4
     ],
     "epochs": 100,
-    "batch_size": 64
+    "batch_size": 64,
+    "train_loss_target": 0.2
   },
   "momentum_0.0": {
     "lr": 0.05,

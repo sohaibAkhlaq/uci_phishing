@@ -1,6 +1,33 @@
 {
   "selection_rule": "lowest validation loss across the grid, seed 42",
   "n_configs": 24,
+  "grid": {
+    "hidden": [
+      [
+        16
+      ],
+      [
+        32,
+        16
+      ],
+      [
+        64,
+        32
+      ]
+    ],
+    "activation": [
+      "relu",
+      "tanh"
+    ],
+    "dropout": [
+      0.0,
+      0.2
+    ],
+    "lr": [
+      0.001,
+      0.01
+    ]
+  },
   "config": {
     "hidden": [
       64,

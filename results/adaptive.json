@@ -14,6 +14,7 @@
     ],
     "epochs": 100,
     "batch_size": 64,
+    "train_loss_target": 0.2,
     "rho": 0.9,
     "eps": 1e-08
   },
