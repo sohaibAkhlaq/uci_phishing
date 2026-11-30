@@ -1,0 +1,49 @@
+{
+  "rows_before_dedup": 11055,
+  "exact_duplicate_rows": 5206,
+  "duplicate_fraction": 0.4709181365897784,
+  "rows_after_dedup": 5849,
+  "unique_rows_with_conflicting_label": 128,
+  "phishing_fraction_before_dedup": 0.44305744007236547,
+  "phishing_fraction_after_dedup": 0.5161566079671739,
+  "features_taking_value_0": 9,
+  "top_feature_label_correlations": {
+    "sslfinal_state": -0.6985471268071254,
+    "url_of_anchor": -0.6784123659097611,
+    "prefix_suffix": -0.37505282919785826,
+    "having_sub_domain": -0.30058617278508915,
+    "sfh": -0.2943555749730357,
+    "web_traffic": -0.28318114466429734,
+    "request_url": -0.25693775478498565,
+    "links_in_tags": -0.25412311518952657
+  },
+  "features_with_abs_label_corr_below_0.05": 10,
+  "top_feature_pairs": [
+    {
+      "a": "favicon",
+      "b": "popupwindow",
+      "r": 0.93097157123443
+    },
+    {
+      "a": "favicon",
+      "b": "port",
+      "r": 0.8088388453394544
+    },
+    {
+      "a": "shortining_service",
+      "b": "double_slash_redirecting",
+      "r": 0.8078555734174242
+    },
+    {
+      "a": "port",
+      "b": "submitting_to_email",
+      "r": 0.7871376007616608
+    },
+    {
+      "a": "port",
+      "b": "popupwindow",
+      "r": 0.7483065245558178
+    }
+  ],
+  "feature_pairs_abs_r_above_0.5": 25
+}
