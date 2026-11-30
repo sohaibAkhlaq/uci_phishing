@@ -1,0 +1,47 @@
+{
+  "evaluated_at": "2026-11-30T12:59:28+05:00",
+  "seed": 42,
+  "config": {
+    "hidden": [
+      64,
+      32
+    ],
+    "activation": "tanh",
+    "dropout": 0.2,
+    "lr": 0.01
+  },
+  "checkpoint_epoch": 14,
+  "checkpoint_sha256": "9c9eeaa63329610bd8d2eb8e4c55d71137815c773ffc24d6bc286d32a54d06b4",
+  "n_test": 878,
+  "test_at_0.5": {
+    "threshold": 0.5,
+    "accuracy": 0.9214123006833713,
+    "precision": 0.9266666666666666,
+    "recall": 0.9205298013245033,
+    "f1": 0.9235880398671097,
+    "f2": 0.9217506631299734,
+    "roc_auc": 0.9810154525386313,
+    "confusion": {
+      "TP": 417,
+      "FP": 33,
+      "TN": 392,
+      "FN": 36
+    }
+  },
+  "test_at_chosen_threshold": {
+    "threshold": 0.24751703441143036,
+    "accuracy": 0.9066059225512528,
+    "precision": 0.8747474747474747,
+    "recall": 0.9558498896247241,
+    "f1": 0.9135021097046413,
+    "f2": 0.9384482011270048,
+    "roc_auc": 0.9810154525386313,
+    "confusion": {
+      "TP": 433,
+      "FP": 62,
+      "TN": 363,
+      "FN": 20
+    }
+  },
+  "threshold_rule": "maximise F2 on validation (recall weighted over precision because a missed phishing site costs more); among ties take the threshold closest to 0.5"
+}

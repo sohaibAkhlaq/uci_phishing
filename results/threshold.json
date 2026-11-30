@@ -1,0 +1,34 @@
+{
+  "rule": "maximise F2 on validation (recall weighted over precision because a missed phishing site costs more); among ties take the threshold closest to 0.5",
+  "chosen_threshold": 0.24751703441143036,
+  "validation_at_0.5": {
+    "threshold": 0.5,
+    "accuracy": 0.9464082098061574,
+    "precision": 0.941304347826087,
+    "recall": 0.9558498896247241,
+    "f1": 0.9485213581599123,
+    "f2": 0.9529049295774648,
+    "roc_auc": 0.9918806489233204,
+    "confusion": {
+      "TP": 433,
+      "FP": 27,
+      "TN": 397,
+      "FN": 20
+    }
+  },
+  "validation_at_chosen": {
+    "threshold": 0.24751703441143036,
+    "accuracy": 0.936145952109464,
+    "precision": 0.8993963782696177,
+    "recall": 0.9867549668874173,
+    "f1": 0.9410526315789474,
+    "f2": 0.9679514941533132,
+    "roc_auc": 0.9918806489233204,
+    "confusion": {
+      "TP": 447,
+      "FP": 50,
+      "TN": 374,
+      "FN": 6
+    }
+  }
+}
