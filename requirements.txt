@@ -1,10 +1,11 @@
-numpy
-pandas
-matplotlib
+# Core numerical libraries are pinned to the versions that produced results/.
+numpy==1.26.4
+pandas==2.1.3
+torch==2.1.2
 # scikit-learn: ONLY data split, scaling, metric cross-checks and demo data (not Stage 2 models)
-scikit-learn
-torch
-ucimlrepo
+scikit-learn==1.3.2
+ucimlrepo==0.0.7
+matplotlib>=3.8
 jupyter
-nbconvert
-pytest
+nbconvert>=7
+pytest>=8
