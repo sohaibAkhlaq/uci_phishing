@@ -1,0 +1,92 @@
+{
+  "seed": 42,
+  "config": {
+    "hidden": [
+      64,
+      32
+    ],
+    "activation": "tanh",
+    "dropout": 0.2,
+    "lr": 0.01
+  },
+  "data": "validation only",
+  "baseline_all_features": {
+    "n_features": 30,
+    "best_val_loss": 0.11886207014322281,
+    "best_epoch": 14,
+    "val_accuracy": 0.9464082098061574,
+    "val_recall": 0.9558498896247241
+  },
+  "without_group": {
+    "address_bar": {
+      "n_features": 18,
+      "best_val_loss": 0.23718658089637756,
+      "best_epoch": 26,
+      "val_accuracy": 0.8893956670467503,
+      "val_recall": 0.8587196467991169,
+      "removed_features": [
+        "having_ip_address",
+        "url_length",
+        "shortining_service",
+        "having_at_symbol",
+        "double_slash_redirecting",
+        "prefix_suffix",
+        "having_sub_domain",
+        "sslfinal_state",
+        "domain_registration_length",
+        "favicon",
+        "port",
+        "https_token"
+      ],
+      "val_loss_change": 0.11832451075315475
+    },
+    "abnormal": {
+      "n_features": 24,
+      "best_val_loss": 0.1955917924642563,
+      "best_epoch": 27,
+      "val_accuracy": 0.9167616875712656,
+      "val_recall": 0.9337748344370861,
+      "removed_features": [
+        "request_url",
+        "url_of_anchor",
+        "links_in_tags",
+        "sfh",
+        "submitting_to_email",
+        "abnormal_url"
+      ],
+      "val_loss_change": 0.07672972232103348
+    },
+    "html_javascript": {
+      "n_features": 25,
+      "best_val_loss": 0.12962883710861206,
+      "best_epoch": 14,
+      "val_accuracy": 0.9532497149372862,
+      "val_recall": 0.9536423841059603,
+      "removed_features": [
+        "redirect",
+        "on_mouseover",
+        "rightclick",
+        "popupwindow",
+        "iframe"
+      ],
+      "val_loss_change": 0.010766766965389252
+    },
+    "domain": {
+      "n_features": 23,
+      "best_val_loss": 0.14435707032680511,
+      "best_epoch": 20,
+      "val_accuracy": 0.9395667046750285,
+      "val_recall": 0.9315673289183223,
+      "removed_features": [
+        "age_of_domain",
+        "dnsrecord",
+        "web_traffic",
+        "page_rank",
+        "google_index",
+        "links_pointing_to_page",
+        "statistical_report"
+      ],
+      "val_loss_change": 0.025495000183582306
+    }
+  }
+}

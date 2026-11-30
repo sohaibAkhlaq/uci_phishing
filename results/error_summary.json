@@ -1,0 +1,27 @@
+{
+  "threshold": 0.5,
+  "n_test": 878,
+  "n_errors": 69,
+  "false_negatives": 36,
+  "false_positives": 33,
+  "errors_with_conflicting_twin": 13,
+  "errors_with_probability_0.2_to_0.8": 38,
+  "mean_feature_values": {
+    "all_phishing": {
+      "sslfinal_state": -0.39293598233995586,
+      "url_of_anchor": -0.5960264900662252
+    },
+    "all_legitimate": {
+      "sslfinal_state": 0.8070588235294117,
+      "url_of_anchor": 0.36941176470588233
+    },
+    "false_negatives": {
+      "sslfinal_state": 0.8333333333333334,
+      "url_of_anchor": 0.05555555555555555
+    },
+    "false_positives": {
+      "sslfinal_state": 0.21212121212121213,
+      "url_of_anchor": 0.030303030303030304
+    }
+  }
+}
