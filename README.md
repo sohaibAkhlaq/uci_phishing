@@ -36,6 +36,8 @@ python demo.py --index 0          # one sample from the test split
 python demo.py                    # prompts for an index or 30 feature values
 python check_report.py            # report numbers against results/
 python present.py                 # one-screen summary of saved results
+python demo_samples.py            # 8 ready-made sample websites (incl. mistakes)
+python demo_samples.py --whatif 1 sslfinal_state=1 url_of_anchor=1
 python check_final.py             # all final checks, PASS or FAIL
 ```
 
